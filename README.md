@@ -1,8 +1,9 @@
 # One Packet, One Genius Upgrade
 
-![rank](https://make.fun/badge/zalana28/packet-upgrade-entry/rank.svg)
-![reward](https://make.fun/badge/zalana28/packet-upgrade-entry/reward.svg)
-![make.fun](https://make.fun/badge/makefun.svg)
+[![make.fun bounty](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040.svg)](https://make.fun/bounty/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040)
+![rank](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040/zalana28/packet-upgrade-entry/rank.svg)
+![reward](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040/zalana28/packet-upgrade-entry/reward.svg)
+
 
 Bounty: https://make.fun/bounty/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040
 
